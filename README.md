@@ -18,8 +18,7 @@ I'm a Senior Software Engineer based in Muscat, Oman, with 7+ years of experienc
 
 ## What I Work On
 
-**Government & Enterprise Platforms** — Currently building Oman's national SME e-services platform: a 25+ project layered solution integrating six government entities (Ministry of Commerce and Industry, Ministry of Labour, Ministry of Social Development, Oman Chamber of Commerce and Industry, Oman Development Bank, and GOV.OM).
-
+**Government & Enterprise Platforms** — Currently building SMEDA's national SME e-services platform: a 25+ project layered solution integrating five government entities (Ministry of Commerce and Industry, Ministry of Labour, Ministry of Social Development, Oman Chamber of Commerce and Industry, and Oman Development Bank), with SMEDA's services integrated into the GOV.OM national portal.
 **Full Stack .NET Applications** — Blazor (Server and WebAssembly), Angular, and React on top of ASP.NET Core, Minimal APIs, and microservices. Clean Architecture, DDD, and SOLID principles to keep large codebases maintainable as teams grow.
 
 **Real-Time & Collaboration Systems** — Architected and built *One Team*, a Microsoft Teams-style collaboration suite (chat, WebRTC video, Exchange-integrated calendar, document management, push notifications) on Blazor WebAssembly and SignalR, in production org-wide.
