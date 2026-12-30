@@ -4,7 +4,7 @@
 
 ### Senior Software Engineer | Full-Stack .NET Developer
 
-*7+ years shipping enterprise and government-scale platforms on the Microsoft stack — schema to UI, web to mobile.*
+*7+ years building government and enterprise systems on .NET, from database to web and mobile.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joharabbas/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/syedjoharabbas)
@@ -14,33 +14,32 @@
 
 ---
 
-I'm a Senior Software Engineer based in Muscat, Oman, with 7+ years of experience designing and delivering enterprise and government-scale applications on the Microsoft .NET stack. At the SMEs Development Authority I lead the integration of **Riyada**, Oman's national SME e-services platform, into **GOV.OM**, Oman's Government Unified Platform (GUP). Citizens now apply for, pay for and track SMEDA services from the national portal. I also work on Riyada's staff portal, public API and Android/iOS apps, built on Blazor, .NET 10 and SQL Server. I've delivered 160+ REST APIs across US healthcare SaaS and government platforms, cut application load times by 80%, and improved application performance by 40%.
+I'm a senior software engineer in Muscat, Oman. I work at the SMEs Development Authority (SMEDA) on **Riyada**, Oman's national SME e-services platform, and I led its integration with **GOV.OM**, the Government Unified Platform. Before that I spent nearly six years on US healthcare SaaS. Across both, I've shipped 160+ REST APIs, cut page load times by 80% and improved application performance by 40%.
 
-## ⭐ Featured: SMEDA Services on GOV.OM (Government Unified Platform)
+## GOV.OM Integration
 
-Led SMEDA's integration with GOV.OM end to end, bringing 11 SME services onto Oman's national government portal.
+I led SMEDA's integration with GOV.OM. Citizens can now apply for, pay for and track 11 SMEDA services on the national portal, including SME Card, Startup Card, Incubator, Mentorship and Advisory.
 
-- **National portal services** — SME Card, Startup Card, Incubator, Mentorship, Advisory and more, available to citizens directly on GOV.OM.
-- **[GUPBlazor](https://github.com/SMEDAOman/GUPBlazor)** — Open-source Blazor implementation of the GOV.OM design system (66 components, WCAG 2.2 AA, full RTL and Arabic), published on [NuGet](https://www.nuget.org/packages/GUPBlazor) for any .NET team building GOV.OM services.
-- **Seamless citizen journey** — Single sign-on from GOV.OM with national digital identity, online payments, live application tracking and notifications, and SMEDA-issued documents available on the national portal.
+- **Citizen services on GOV.OM.** Sign in through GOV.OM with national digital identity, pay online, follow the application and get notified as it moves, and download SMEDA-issued documents from the portal.
+- **[GUPBlazor](https://github.com/SMEDAOman/GUPBlazor).** An open-source Blazor version of the GOV.OM design system: 66 components, WCAG 2.2 AA, RTL and Arabic. It's on [NuGet](https://www.nuget.org/packages/GUPBlazor), so other .NET teams can use it for their own GOV.OM services.
 
-**Tech:** Blazor · .NET 10 · ASP.NET Core · Apache Kafka (event streaming) · REST APIs · SQL Server · SSO / national digital identity · Docker · Azure DevOps CI/CD
+**Tech:** Blazor, .NET 10, ASP.NET Core, Apache Kafka, REST APIs, SQL Server, SSO with national digital identity, Docker, Azure DevOps CI/CD
 
 ## What I Work On
 
-**Government & Enterprise Platforms** — Riyada is a 25+ project layered solution with workflow integrations to seven government entities: the Ministry of Commerce and Industry, Ministry of Labour, Ministry of Social Development, Oman Chamber of Commerce and Industry, Oman Development Bank, Public Authority for Social Insurance, and Public Authority of Manpower Register. Its citizen services are delivered through the staff portal, GOV.OM, a public API and the mobile apps.
+**Government platforms.** Riyada is a 25+ project solution integrated with seven government entities: the Ministry of Commerce and Industry, Ministry of Labour, Ministry of Social Development, Oman Chamber of Commerce and Industry, Oman Development Bank, Public Authority for Social Insurance and Public Authority of Manpower Register. Citizens reach it through the staff portal, GOV.OM, a public API and the mobile apps.
 
-**Full Stack .NET Applications** — Blazor (Server and WebAssembly), Angular, and React on top of ASP.NET Core, Minimal APIs, and microservices. Clean Architecture, DDD, and SOLID principles to keep large codebases maintainable as teams grow.
+**Full-stack .NET.** Blazor (Server and WebAssembly), Angular and React on ASP.NET Core, Minimal APIs and microservices, organized with Clean Architecture, DDD and SOLID.
 
-**Payments & Documents** — Built a .NET 10 payment broker for online government service payments (ASP.NET Core, background workers, webhooks, SQL Server), and a Blazor document verification service for SMEDA-issued certificates.
-
-**Cross-Platform Mobile** — The bilingual (English/Arabic) Riyada app for Android and iOS: shipped on .NET MAUI with WCAG 2.2 AA accessibility, then rebuilt in Flutter/Dart for v3.0 with an OpenAPI-generated client sharing one typed contract with the web, and Azure DevOps release pipelines for both stores.
-
-**Real-Time & Collaboration Systems** — Architected and built *One Team*, a Microsoft Teams-style collaboration suite on Blazor WebAssembly and SignalR, in production org-wide: team chat, LiveKit group video calls, Exchange-integrated calendar, file library, Web Push notifications and LDAP/AD sign-in.
+**Payments and documents.** A .NET 10 payment broker for government service fees (ASP.NET Core, background workers, webhooks, SQL Server), and a Blazor service that verifies SMEDA-issued certificates.
 
 **Mobile.** The bilingual (English/Arabic) Riyada app for Android and iOS. It ran on .NET MAUI up to v2.1, with WCAG 2.2 AA accessibility work, and I rebuilt it in Flutter for v3.0. Its API client is generated from the same OpenAPI contract the web uses, and Azure DevOps pipelines build both store releases.
 
-**Identity & Security** — JWT, OAuth 2.0, RBAC, LDAP/Active Directory, SAML, and single sign-on with national government identity providers.
+**Real-time collaboration.** I designed and built *One Team*, an internal Teams-style app on Blazor WebAssembly and SignalR that the whole organization uses: chat, LiveKit video calls, an Exchange calendar, a file library, web push notifications and LDAP/AD sign-in.
+
+**Healthcare SaaS.** 130+ REST API endpoints across two EHR platforms, talkEHR at CareCloud and PracticeEHR at Sequel Technologies, used for 100,000+ patients a day.
+
+**Identity and security.** JWT, OAuth 2.0, RBAC, LDAP/Active Directory, SAML, and SSO with national identity providers.
 
 ## Tech Stack
 
@@ -98,31 +97,33 @@ Led SMEDA's integration with GOV.OM end to end, bringing 11 SME services onto Om
 ![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
 
 
-- **Clean Architecture** — domain, application, infrastructure, and API layers kept independent
-- **SOLID & DDD** — designing around the domain, not the database schema
-- **Shared service layer** — one consistent path to data and external services across web, API and mobile
-- **Event-Driven Architecture** — Kafka, RabbitMQ and webhooks for real-time and cross-system integration
-- **Accessibility by default** — WCAG 2.2 AA, full RTL and Arabic localization
-- **TDD** — xUnit, NUnit, MSTest, Moq/NSubstitute, and Playwright for end-to-end coverage
+## How I Build
+
+- **Clean Architecture:** domain, application, infrastructure and API layers stay independent.
+- **SOLID and DDD:** the model follows the business domain.
+- **One service layer:** web, API and mobile reach data and external services the same way.
+- **Event-driven integration:** Kafka, RabbitMQ and webhooks between systems.
+- **Accessibility:** WCAG 2.2 AA, RTL and Arabic from the start.
+- **Testing:** xUnit, NUnit, MSTest, Moq/NSubstitute, and Playwright end to end.
 
 ## Selected Work
 
-- **SMEDA on GOV.OM + [GUPBlazor](https://github.com/SMEDAOman/GUPBlazor)** — 11 national SME services inside Oman's Government Unified Platform, on an open-source Blazor port of the GOV.OM design system. [Details above.](#-featured-smeda-services-on-govom-government-unified-platform)
-- **Government Payments** — .NET 10 payment broker powering online payments for SMEDA services across web, GOV.OM and mobile.
-- **Riyada Mobile App** — Bilingual Android and iOS app for SME e-services; .NET MAUI through v2.1, Flutter from v3.0, sharing one typed API contract with the web.
-- **One Team** — Microsoft Teams-style collaboration platform on Blazor WebAssembly, SignalR and LiveKit, in production org-wide.
-- **Attendance System** — Workforce attendance platform with face-recognition check-in (ONNX Runtime), a Blazor admin portal and a .NET MAUI mobile app.
-- **[CertSync IIS](https://github.com/syedjoharabbas/CertSync-IIS)** — Open-source certificate syncer and expiry monitor for IIS, written in Rust: native desktop app, CLI and Windows service; ACME, folder and master-server sources; config backup, post-sync verification and automatic rollback.
+- **SMEDA on GOV.OM and [GUPBlazor](https://github.com/SMEDAOman/GUPBlazor):** 11 SME services on Oman's national portal, built on an open-source Blazor port of the GOV.OM design system. [More above.](#govom-integration)
+- **Payment broker:** a .NET 10 service that handles online payments for SMEDA services on the web, GOV.OM and mobile.
+- **Riyada mobile app:** bilingual Android and iOS app; .NET MAUI up to v2.1, Flutter from v3.0.
+- **One Team:** internal collaboration app on Blazor WebAssembly, SignalR and LiveKit.
+- **Attendance system:** face-recognition check-in (ONNX Runtime), a Blazor admin portal and a .NET MAUI app.
+- **[CertSync IIS](https://github.com/syedjoharabbas/CertSync-IIS):** an open-source Rust tool that watches IIS certificates for expiry and moves bindings to renewed ones. It backs up the config first, checks the site afterwards and rolls back on failure. Ships as a desktop app, a CLI and a Windows service, with ACME, folder and master-server sources.
 
-**More at SMEDA**
-- **SME e-Services API Hub** — The original REST API layer behind SMEDA's e-services (SME Card, Startup Card, Readiness, Mentorship, Franchise, Exhibition, Business Support), with full Arabic/English localization and government-registry integration.
-- **Investment Map** — Interactive Blazor map of investment opportunities across Oman, built on Google Maps and Fluent UI.
-- **Nawafez** — Public bilingual portal showcasing Omani SMEs and their products, with map-based discovery.
-- **SocialHub API** — Business search, location and review aggregation service for SME discovery.
-- **Dynamic Board** — Configurable management dashboards on Blazor, with a companion .NET MAUI mobile app.
-- **Shared modules** — Contributions to SMEDA's file-serving, training, appointments and time-attendance integration services.
+**Also at SMEDA**
+- **SME e-Services API Hub:** the first REST API behind SMEDA's e-services (SME Card, Startup Card, Readiness, Mentorship, Franchise, Exhibition, Business Support), in Arabic and English, connected to government registries.
+- **Investment Map:** a Blazor map of investment opportunities in Oman, on Google Maps and Fluent UI.
+- **Nawafez:** a bilingual public portal for finding Omani SMEs and their products on a map.
+- **SocialHub API:** business search, locations and reviews for SME discovery.
+- **Dynamic Board:** configurable management dashboards in Blazor, with a .NET MAUI app.
+- **Shared modules:** work on SMEDA's file-serving, training, appointments and attendance integration services.
 
-**Side projects** — [FlickBinge](https://github.com/syedjoharabbas/FlickBinge) (.NET microservices with a YARP gateway, RabbitMQ, Polly and Semantic Kernel recommendations) · [HireWire](https://github.com/syedjoharabbas/HireWire) (mini ATS on .NET and React + Tailwind)
+**Side projects:** [FlickBinge](https://github.com/syedjoharabbas/FlickBinge) (.NET microservices with a YARP gateway, RabbitMQ, Polly and Semantic Kernel recommendations) and [HireWire](https://github.com/syedjoharabbas/HireWire) (a small applicant tracker on .NET, React and Tailwind)
 
 ## Experience
 
@@ -147,8 +148,6 @@ Microsoft Certified: Azure Fundamentals (AZ-900) · C# · Angular · SQL
 
 <div align="center">
 
-*Always happy to talk .NET, government platforms, payments, Blazor, or building full products from scratch.*
-
-**[Let's connect →](https://www.linkedin.com/in/joharabbas/)**
+*Want to talk .NET, government platforms or Blazor? [Message me on LinkedIn.](https://www.linkedin.com/in/joharabbas/)*
 
 </div>
