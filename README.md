@@ -38,7 +38,7 @@ Led SMEDA's integration with GOV.OM end to end, bringing 11 SME services onto Om
 
 **Real-Time & Collaboration Systems** — Architected and built *One Team*, a Microsoft Teams-style collaboration suite on Blazor WebAssembly and SignalR, in production org-wide: team chat, LiveKit group video calls, Exchange-integrated calendar, file library, Web Push notifications and LDAP/AD sign-in.
 
-**Healthcare SaaS & Multi-Tenant Systems** — Built and integrated 130+ REST API endpoints across two enterprise EHR platforms (talkEHR at CareCloud, PracticeEHR at Sequel Technologies), serving 100,000+ patients daily.
+**Mobile.** The bilingual (English/Arabic) Riyada app for Android and iOS. It ran on .NET MAUI up to v2.1, with WCAG 2.2 AA accessibility work, and I rebuilt it in Flutter for v3.0. Its API client is generated from the same OpenAPI contract the web uses, and Azure DevOps pipelines build both store releases.
 
 **Identity & Security** — JWT, OAuth 2.0, RBAC, LDAP/Active Directory, SAML, and single sign-on with national government identity providers.
 
@@ -97,7 +97,6 @@ Led SMEDA's integration with GOV.OM end to end, bringing 11 SME services onto Om
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
 ![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
 
-## Architecture Principles
 
 - **Clean Architecture** — domain, application, infrastructure, and API layers kept independent
 - **SOLID & DDD** — designing around the domain, not the database schema
@@ -127,13 +126,13 @@ Led SMEDA's integration with GOV.OM end to end, bringing 11 SME services onto Om
 
 ## Experience
 
-- **Senior Software Engineer**, Authority of SME Development (SME Oman) — Muscat, Oman *(05/2024 – Present)*
-- **Senior Software Engineer**, Sequel Technologies — Rawalpindi, Pakistan *(07/2022 – 04/2024)*
-- **Software Engineer**, MTBC (now CareCloud) — Rawalpindi, Pakistan *(09/2018 – 06/2022)*
+- **Senior Software Engineer**, Authority of SME Development (SME Oman), Muscat, Oman *(05/2024 – present)*
+- **Senior Software Engineer**, Sequel Technologies, Rawalpindi, Pakistan *(07/2022 – 04/2024)*
+- **Software Engineer**, MTBC (now CareCloud), Rawalpindi, Pakistan *(09/2018 – 06/2022)*
 
 ## Education & Certifications
 
-**B.S. Software Engineering** — Foundation University, Islamabad, Pakistan (2016–2020)
+**B.S. Software Engineering**, Foundation University, Islamabad, Pakistan (2016–2020)
 Microsoft Certified: Azure Fundamentals (AZ-900) · C# · Angular · SQL
 
 ## GitHub Stats
